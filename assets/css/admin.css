@@ -1,0 +1,25 @@
+/* BIRO 404 Visibility Baseline: Tools screen. Loaded only on that screen. */
+.visbase-pill{display:inline-block;font-size:12px;font-weight:600;line-height:1.6;padding:0 8px;border-radius:10px;white-space:nowrap}
+.visbase-visible,.visbase-gain{background:#e7f6ea;color:#1a6b2b}
+.visbase-hidden,.visbase-loss{background:#fbe9e9;color:#a01b1b}
+.visbase-unreachable,.visbase-not_checked,.visbase-change{background:#fcf3e1;color:#7a4e00}
+.visbase-same,.visbase-new,.visbase-removed{background:#f0f0f1;color:#50575e}
+.visbase-f{margin:0 0 8px;padding-left:8px;border-left:3px solid #dcdcde}
+.visbase-f.block{border-color:#d63638}
+.visbase-f.warn{border-color:#dba617}
+.visbase-f p{margin:0 0 2px}
+.visbase-ev{margin-top:6px}
+.visbase-ev table{font-size:12px}
+.visbase-ev td{padding:2px 8px 2px 0;vertical-align:top;word-break:break-all}
+.visbase-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.visbase-actions form{margin:0}
+.visbase-pages{columns:2 280px;margin:8px 0}
+.visbase-pages label{display:block;margin:0 0 4px;break-inside:avoid}
+.visbase-table td{vertical-align:top}
+.visbase-change-list{margin:4px 0 0;font-size:12px;color:#50575e}
+.visbase-intro{max-width:760px}
+.visbase-status{margin:16px 0}
+.visbase-headline{font-size:15px}
+.visbase-list{list-style:disc;padding-left:20px;max-width:760px}
+.visbase-table .visbase-col-page{width:22%}
+.visbase-table .visbase-col-narrow{width:14%}
